@@ -1,0 +1,53 @@
+TG TRAFFIC - İLK KURULUM
+(English below)
+
+1) ZIP'İ ÇIKAR
+   Zip dosyasına sağ tıkla > Tümünü ayıkla. Uygulamayı zip'in içinden açma.
+
+2) TGTraffic.exe DOSYASINI AÇ
+   Windows "bilinmeyen yayıncı" uyarısı verirse: Ek bilgi > Yine de çalıştır.
+   Uygulama dijital imzalı olmadığı için bu uyarı çıkabilir.
+
+3) KURULUMU BİTİR
+   LFS klasörün ekranda görünür. Görünmüyorsa LFS.exe dosyasını göster.
+   "Oyuna otomatik bağlan" açık kalsın ve "Kurulumu bitir"e bas.
+   LFS o sırada açıksa bir kez kapatıp aç.
+
+4) OYUNA GİR
+   LFS > Tek Oyunculu > South City > "City" düzeni > aracını seç, piste çık.
+
+5) TRAFİĞİ BAŞLAT
+   Trafik kapalıysa uygulamadaki güç düğmesine bas.
+   Araçlar yaklaşık 25 saniyede gelir.
+   "Otobana ışınlan" aracını otobana götürür.
+
+İPUÇLARI
+ - Selektör yap: yan şerit uygunsa öndeki araç yol verir.
+ - Araçlar sayfasından trafikteki araçları seç.
+ - FPS düşerse Ayarlar'dan yapay zekâ araç sayısını azalt.
+
+ÇALIŞMIYORSA
+ - "Bağlantı yok" yazıyorsa: oyunda T'ye bas, /insim 29999 yaz, Enter'a bas.
+ - Çevrimiçi sunucularda çalışmaz, yalnızca tek oyunculuda çalışır.
+ - Pistin South City, düzenin "City" olduğundan emin ol.
+
+KALDIRMA:   Uygulamada Kurulum > Kaldır (ya da Tütüncüler Launcher)
+GÜNCELLEME: Yeni sürüm çıkınca uygulamada "Güncelle" düğmesi görünür.
+
+------------------------------------------------------------
+
+TG TRAFFIC - FIRST SETUP
+
+1) Extract the zip. Do not run the app from inside it.
+2) Open TGTraffic.exe. If Windows warns about an unknown publisher:
+   More info > Run anyway. The app is not digitally signed.
+3) Check your LFS folder, leave "Connect to the game automatically" on
+   and finish the setup. If LFS was open, restart it once.
+4) In LFS: Single Player > South City > "City" layout > go on track.
+5) If traffic is off, press the power button in the app.
+   Vehicles arrive in about 25 seconds.
+
+Not connecting? Press T in the game, type /insim 29999 and press Enter.
+Works only in single player. Low FPS? Lower the number of AI vehicles.
+
+https://github.com/tutunculermods/lfstrafficmod
